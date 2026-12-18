@@ -61,7 +61,7 @@ def tile_background(canvas_widget: tk.Canvas, width: int, height: int, tag: str)
 
 page_background_canvas = tk.Canvas(root, borderwidth=0, highlightthickness=0)
 page_background_canvas.place(x=0, y=0, relwidth=1, relheight=1)
-page_background_canvas.lower()
+root.tk.call("lower", page_background_canvas._w)
 
 def update_root_background(event: Optional[tk.Event] = None) -> None:
     width = event.width if event is not None else page_background_canvas.winfo_width()

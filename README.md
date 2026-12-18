@@ -14,7 +14,12 @@ If you see a missing feature please suggest by contacting author Sumeet Chand @ 
 
 # Setup
 
-1. No Installation required. Either have Python installed (you can download from here https://www.python.org/downloads/) and run main.py or build yourself for an executable if the relevant release is not bundled.
+1. Install Python (available from https://www.python.org/downloads/) if needed. From the project folder, install the dependencies and start the app:
+   ```powershell
+   python -m pip install pillow requests beautifulsoup4
+   python .\main.py
+   ```
+   The app opens as a desktop window; the command prompt is only used to launch it. You can also build an executable if the relevant release is not bundled.
 2. Once you've started the app for the first time click ```rescan images``` and wait for all the map images to download then wait for images to download and done.
 3. Select a map to like it, rate it from 1 to 5 stars, or add notes with **Edit notes**; ratings and notes display beneath each map image. Use the settings' **Show** filter to see all maps, unliked 0-star maps, or maps with an exact 1-5-star rating. Your likes, ratings, and notes are saved in ```map_ratings.json``` beside the app.
 4. Change preview size with the **Image size** slider (100-1000 pixels). On smaller windows, use the settings panel's scrollbars to reach controls that do not fit.
