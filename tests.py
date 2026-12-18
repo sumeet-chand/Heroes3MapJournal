@@ -56,7 +56,7 @@ class TestGUI(unittest.TestCase):
         to simulate a user running the executable in production. The output is a success code
         0 pass, and 1 failure.
 
-        Bin built with: pyinstaller --onefile --noconsole --icon=assets/view_earth.ico --distpath=. main.py
+        Bin built with: pyinstaller --onefile --noconsole --icon=assets/icons/view_earth.ico --distpath=. main.py
 
         Returns:
             Return code. 0 = test passed. 1 = test failed.

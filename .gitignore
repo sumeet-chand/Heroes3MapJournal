@@ -6,6 +6,8 @@ __pycache__
 build
 dist
 main.spec
+Heroes3MapJournal.spec
 
 # user files
 map_images
+map_ratings.json
